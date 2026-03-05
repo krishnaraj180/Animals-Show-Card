@@ -14,7 +14,7 @@ A simple interactive web application built using React.js that dynamically displ
 
 ##🛠️ Technologies Used
 
--React.js
+- React.js
 - JavaScript (ES6)
 - HTML5
 - CSS3
