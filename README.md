@@ -1,16 +1,81 @@
-# React + Vite
+###Animals ShowCard 🐾
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple interactive web application built using React.js that dynamically displays different animals when the user clicks the "Add Animals" button. The project demonstrates core React concepts like components, props, state management, and list rendering.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##🚀 Features
 
-## React Compiler
+- Add random animals dynamically
+- Built using React Functional Components
+- Uses React Hooks (useState)
+- Dynamic rendering using map()
+- Simple and responsive UI
+- Each animal card displays an image with a small like icon ❤️
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+-React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Vite (for fast development server)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##📂 Project Structure
+
+src
+│
+├── components
+│   └── AnimalShow.jsx
+│
+├── images
+│   ├── bird.svg
+│   ├── cat.svg
+│   ├── cow.svg
+│   ├── dog.svg
+│   ├── gator.svg
+│   └── horse.svg
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+
+
+##⚙️ How It Works
+
+- User clicks the Add Animals button.
+- A random animal is selected from the list.
+- The animal is added to the state array.
+- React re-renders the UI and displays the new animal card.
+
+##📸 Preview
+
+The application displays animal cards such as:
+
+- Bird 🐦
+- Cat 🐱
+- Cow 🐄
+- Dog 🐶
+- Horse 🐎
+- Gator 🐊
+
+Animals appear randomly whenever the button is clicked.
+
+##🎯 Learning Purpose
+
+This project helps understand:
+
+- React Component Architecture
+- Props in React
+- State Management using useState
+- Dynamic Rendering with map()
+- Handling User Events
+
+##👨‍💻 Author
+
+Krishnaraj R
+React Developer | Full Stack Web Developer | AI enthusiastist
+
+Passionate about building modern web applications using React.js and creating reusable UI components.
+
+GitHub: https://github.com/krishnaraj180
+LinkedIn: https://www.linkedin.com/in/krishnaraj-r-996871305/
